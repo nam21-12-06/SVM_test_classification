@@ -13,7 +13,11 @@ models/*.pkl
 # 4. Evaluation 
 outputs/*
 !outputs/*.png
-# 5. VS Code & OS
+
+# 5. Local reports
+TECHNICAL_REPORT.md
+
+# 6. VS Code & OS
 .vscode/
 .idea/
 Thumbs.db
